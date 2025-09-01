@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="452.0" prefWidth="372.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.mrdarkimc.notanotherstringjoiner.fxcontrollers.RightPanelController">
+   <children>
+      <TextArea fx:id="right_input_text" layoutX="20.0" layoutY="20.0" onKeyReleased="#rightTextInputOnInputChange" prefHeight="193.0" prefWidth="327.0" />
+      <ChoiceBox fx:id="right_placeholder_choicebox" layoutX="20.0" layoutY="230.0" prefHeight="25.0" prefWidth="250.0" onAction="#rightPlaceholderOnSelectionChange" />
+      <CheckBox fx:id="right_use_loaders_checkbox" layoutX="280.0" layoutY="230.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="67.0" text="use loaders" />
+      <TextField fx:id="right_template_field" layoutX="60.0" layoutY="270.0" onKeyReleased="#rightTemplateOnInputChange" prefHeight="25.0" prefWidth="286.0" />
+      <CheckBox fx:id="right_template_checkbox" layoutX="35.0" layoutY="264.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="35.0" />
+      <CheckBox fx:id="right_lowercase_checkbox" layoutX="35.0" layoutY="306.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="97.0" text="toLowerCase" />
+      <CheckBox fx:id="right_uppercase_checkbox" layoutX="35.0" layoutY="344.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="97.0" text="toUpperCase" />
+      <CheckBox fx:id="right_trim_checkbox" layoutX="35.0" layoutY="382.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="97.0" text="trim" />
+      <CheckBox fx:id="right_removespace_checkbox" layoutX="35.0" layoutY="420.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="97.0" text="removeSpace" />
+      <CheckBox fx:id="right_removeempty_checkbox" layoutX="35.0" layoutY="458.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="97.0" text="removeEmpty" />
+      <Button fx:id="right_transform_button" layoutX="25.0" layoutY="500.0" mnemonicParsing="false" onAction="#rightTransform" prefHeight="25.0" prefWidth="130.0" text="transform" />
+      <Button fx:id="right_undo_button" layoutX="25.0" layoutY="535.0" mnemonicParsing="false" onAction="#rightUndo" prefHeight="25.0" prefWidth="130.0" text="fck. go back" />
+   </children>
+</AnchorPane>
